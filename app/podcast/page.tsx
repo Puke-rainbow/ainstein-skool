@@ -96,6 +96,15 @@ const guests = [
     image: '/images/podcast/emrah-bayraktar.png',
     position: 'right bottom',
   },
+  {
+    number: '11',
+    name: 'Ming Wu',
+    company: 'Meet Eden',
+    episode: 'He Built an AI That Could Kill Your Apps',
+    href: 'https://x.com/pukerrainbrow/status/2124895247276839129?a=SnTc4hQ6lHEtJgsq-Kk&s=20',
+    image: '/images/podcast/ming-wu.png',
+    position: 'right bottom',
+  },
 ]
 
 
